@@ -214,12 +214,13 @@ table th {
     cursor: hand;
 	}
 	
- .b{stroke:#95c125;}
+ .b{stroke:#000000;}
  .b,.c,.d{fill:none;stroke-linecap:round;stroke-linejoin:round;}
  .b,.d{stroke-width:19.84px;}
  .c{stroke:#fff;stroke-width:42.52px;}
- .d{stroke:#595958;}
+ .d{stroke:#000000;}
  .e{opacity:.2;}
+ .g{fill:none;stroke:rgb(170, 170, 170);stroke-linecap:round;stroke-linejoin:round;stroke-width:19.84px;}
 
 .header {
   position: relative;
@@ -270,7 +271,7 @@ table th {
   z-index: 99;
 }
 .navTrigger i {
-  background-color: #626774;
+  background-color: #000000;
   border-radius: 2px;
   content: '';
   display: block;
