@@ -207,20 +207,14 @@ table th {
     width: 50px;
     height: 50px;
     margin-top: 15px;
-	margin-left: -3px;
     float: left;
     position: relative;
     z-index: 99;
     cursor: hand;
 	}
 	
- .b{stroke:#000000;}
- .b,.c,.d{fill:none;stroke-linecap:round;stroke-linejoin:round;}
- .b,.d{stroke-width:19.84px;}
- .c{stroke:#fff;stroke-width:42.52px;}
- .d{stroke:#000000;}
- .e{opacity:.2;}
- .g{fill:none;stroke:rgb(170, 170, 170);stroke-linecap:round;stroke-linejoin:round;stroke-width:19.84px;}
+ .d{fill:#010101;}
+ .g{fill:none;stroke:#848484;stroke-linecap:round;stroke-linejoin:round;stroke-width:19.84px;}
 
 .header {
   position: relative;
@@ -243,16 +237,27 @@ table th {
 }
 
 .titleline {
-    background-color: #626774;
+    background-color: #000000;
     width: 50px;
     height: 3px;
-	margin-top: 5px;
+	margin-top: 1px;
     border-radius: 2px;
 }
 
 .title {
   position: absolute;
   top: 130px;
+}
+
+.titletexttop {
+  margin-top: 20px;
+  line-height: 0.9em;"
+  font-weight: 500;
+}
+
+.titletextstandard {
+  line-height: 0.9em;"
+  font-weight: 100;
 }
 
 /* Navbutton */
