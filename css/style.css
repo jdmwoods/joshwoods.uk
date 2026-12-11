@@ -906,7 +906,16 @@ input:focus, textarea:focus {
 	width: 25px;
 	margin-left: 0px;
 	margin-top: 3px;
-        float: left;
+    float: left;
+}
+
+.arrow {
+	width: 15px;
+    float: left;
+}
+
+.h {
+	fill: rgb(170,170,170);
 }
 
 .footer1 {
