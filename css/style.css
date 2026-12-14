@@ -975,3 +975,18 @@ input:focus, textarea:focus {
 		padding-left: 65px;
 	}
 }
+
+
+/* Contact page: logo that morphs into a back arrow on hover (see js/logo-morph.js) */
+.logo-morph {
+    color: #ffffff; /* white, so the exclusion blend shows it black on white */
+}
+
+.logo-morph circle,
+.logo-morph path {
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 3.61px;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
