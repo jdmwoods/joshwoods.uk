@@ -950,6 +950,16 @@ input:focus, textarea:focus {
 	text-align: right;
 }
 
+@media only screen and (min-width: 951px) {
+	.top {
+		padding-right: 0;
+	}
+
+	.top .arrow {
+		float: right;
+	}
+}
+
 @media only screen and (max-width: 550px) {
 	.copyright, .top {
 		width: 100%;
